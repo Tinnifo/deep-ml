@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T17:15:33.775Z",
+  "generated_at": "2026-11-29T06:36:02.598Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -55,6 +55,17 @@
       "path": "math/0020-bayes-theorem",
       "first_solved_at": "2026-11-19T17:15:32.862Z",
       "last_pushed_at": "2026-11-19T17:15:32.862Z"
+    },
+    "math:16": {
+      "kind": "math",
+      "id": "16",
+      "title": "Eigendecomposition and SVD",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/16",
+      "path": "math/0016-eigendecomposition-and-svd",
+      "first_solved_at": "2026-11-29T06:36:01.871Z",
+      "last_pushed_at": "2026-11-29T06:36:01.871Z"
     }
   }
 }
