@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**8** solved · 0 problems · 0 labs · 8 math · 0 intuition
+**9** solved · 0 problems · 0 labs · 8 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-11-07 | [solution](math/0010-matrix-multiplication) |
 | [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2026-12-02 | [solution](math/0006-optimization-convexity-and-critical-points) |
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-11-29 | [solution](math/0016-eigendecomposition-and-svd) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-15 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 
 ---
 
